@@ -12,6 +12,7 @@
 **Monitoring Year:** 2026
 
 ---
+[![DOI](https://zenodo.org/badge/github/1475847874.svg)](https://doi.org/10.5281/zenodo.24634685)
 
 ## Table of Contents
 
