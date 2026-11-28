@@ -205,9 +205,19 @@ The repository includes selected outputs from the analysis:
 ## 10. Project Outputs
 
 ### Maps
-- [Territorial Study Area Map](maps/ForestWatch_Territorial_Study_Area_Map.png)
-- [Multi-Sensor Agreement Map](maps/ForestWatch_MultiSensor_Agreement_Map.png)
-- [Disturbance Density Map](maps/ForestWatch_Disturbance_Density.png)
+## Visual Results
+
+### 1. Territorial Study Area Map
+
+![Territorial Study Area Map](maps/ForestWatch_Territorial_Study_Area_Map.png)
+
+### 2. Multi-Sensor Agreement Map
+
+![Multi-Sensor Agreement Map](maps/ForestWatch_MultiSensor_Agreement_Map.png)
+
+### 3. Disturbance Density Map
+
+![Disturbance Density Map](maps/ForestWatch_Disturbance_Density.png)
 
 ### Results
 - [Multi-Sensor Agreement (CSV)](outputs/ForestWatch_MultiSensor_Agreement_2026.csv)
