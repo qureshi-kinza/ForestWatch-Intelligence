@@ -1,0 +1,9 @@
+earthengine-api
+geemap
+geopandas
+pandas
+numpy
+matplotlib
+rasterio
+shapely
+python-docx
