@@ -202,27 +202,23 @@ The repository includes selected outputs from the analysis:
 | Pandas | Tabular data analysis |
 | Matplotlib | Data visualization |
 
-## 10. Repository Structure
+## 10. Project Outputs
 
-ForestWatch-Intelligence/
-│
-├── ForestWatch_Intelligence_GitHub.ipynb
-├── README.md
-├── requirements.txt
-├── DATA_SOURCES.md
-│
-├── maps/
-│   ├── ForestWatch_Territorial_Study_Area_Map.png
-│   ├── ForestWatch_MultiSensor_Agreement_Map.png
-│   └── ForestWatch_Disturbance_Density.png
-│
-├── results/
-│   ├── ForestWatch_MultiSensor_Agreement_2026.csv
-│   ├── ForestWatch_Territorial_Pressure_Summary.csv
-│   └── ForestWatch_Results_Summary_2026.csv
-│
-└── reports/
-    └── ForestWatch_Technical_Report_Public.pdf
+### Maps
+- [Territorial Study Area Map](maps/ForestWatch_Territorial_Study_Area_Map.png)
+- [Multi-Sensor Agreement Map](maps/ForestWatch_MultiSensor_Agreement_Map.png)
+- [Disturbance Density Map](maps/ForestWatch_Disturbance_Density.png)
+
+### Results
+- [Multi-Sensor Agreement (CSV)](outputs/ForestWatch_MultiSensor_Agreement_2026.csv)
+- [Territorial Pressure Summary (CSV)](outputs/ForestWatch_Territorial_Pressure_Summary.csv)
+- [2026 Results Summary (CSV)](outputs/ForestWatch_Results_Summary_2026.csv)
+
+### Technical Report
+- [Download Technical Report (PDF)](reports/ForestWatch_Technical_Report_Public.pdf)
+
+### Notebook
+- [View Google Earth Engine and Python Workflow](ForestWatch_Intelligence_GitHub.ipynb)
 
 ## 11. Reproducibility
 
