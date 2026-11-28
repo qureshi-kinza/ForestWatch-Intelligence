@@ -1,6 +1,8 @@
 # ForestWatch Intelligence
 ### Satellite-Based Forest Disturbance Screening and Multi-Sensor Geospatial Analysis
 
+https://doi.org/10.5281/zenodo.24634685
+
 ![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-Sentinel--2-green)
 ![Google Earth Engine](https://img.shields.io/badge/Platform-Google_Earth_Engine-orange)
 ![Python](https://img.shields.io/badge/Language-Python-blue)
@@ -12,7 +14,6 @@
 **Monitoring Year:** 2026
 
 ---
-https://doi.org/10.5281/zenodo.24634685
 
 ## Table of Contents
 
