@@ -220,9 +220,9 @@ The repository includes selected outputs from the analysis:
 ![Disturbance Density Map](maps/ForestWatch_Disturbance_Density.png)
 
 ### Results
-- [Multi-Sensor Agreement (CSV)](outputs/ForestWatch_MultiSensor_Agreement_2026.csv)
-- [Territorial Pressure Summary (CSV)](outputs/ForestWatch_Territorial_Pressure_Summary.csv)
-- [2026 Results Summary (CSV)](outputs/ForestWatch_Results_Summary_2026.csv)
+- [Multi-Sensor Agreement (CSV)](results/ForestWatch_MultiSensor_Agreement_2026.csv)
+- [Territorial Pressure Summary (CSV)](results/ForestWatch_Territorial_Pressure_Summary.csv)
+- [2026 Results Summary (CSV)](results/ForestWatch_Results_Summary_2026.csv)
 
 ### Technical Report
 - [Download Technical Report (PDF)](reports/ForestWatch_Technical_Report_Public.pdf)
