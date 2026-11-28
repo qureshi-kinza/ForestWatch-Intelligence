@@ -228,7 +228,7 @@ The repository includes selected outputs from the analysis:
 - [Download Technical Report (PDF)](reports/ForestWatch_Technical_Report_Public.pdf)
 
 ### Notebook
-- [View Google Earth Engine and Python Workflow](ForestWatch_Intelligence_GitHub.ipynb)
+- [View Google Earth Engine and Python Workflow](ForestWatch_Intelligence.ipynb)
 
 ## 11. Reproducibility
 
