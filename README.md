@@ -204,26 +204,25 @@ The repository includes selected outputs from the analysis:
 
 ## 10. Repository Structure
 
-```text
 ForestWatch-Intelligence/
 │
 ├── ForestWatch_Intelligence_GitHub.ipynb
 ├── README.md
 ├── requirements.txt
 ├── DATA_SOURCES.md
+│
 ├── maps/
 │   ├── ForestWatch_Territorial_Study_Area_Map.png
 │   ├── ForestWatch_MultiSensor_Agreement_Map.png
 │   └── ForestWatch_Disturbance_Density.png
 │
-├── oresultss/
+├── results/
 │   ├── ForestWatch_MultiSensor_Agreement_2026.csv
 │   ├── ForestWatch_Territorial_Pressure_Summary.csv
 │   └── ForestWatch_Results_Summary_2026.csv
 │
 └── reports/
     └── ForestWatch_Technical_Report_Public.pdf
-```
 
 ## 11. Reproducibility
 
