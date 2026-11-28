@@ -1,0 +1,4 @@
+Category,Raster_Code,Area_km2
+Sentinel-2 only,1,1720.645
+RADD only,2,108.495
+Both sensors,3,17.277

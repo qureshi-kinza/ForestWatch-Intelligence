@@ -1,0 +1,8 @@
+Indicator,Result,Interpretation
+Study Area,"Kayapo Indigenous Territory, Brazil",Study boundary
+Study Area Size,32812.14 km²,Area calculated from the project boundary
+Sentinel-2 Optical Candidates,"1,737.922 km²","Total optical candidates, including areas detected by both sensors"
+RADD 2026 Alerts,125.772 km²,"Total radar alerts, including areas detected by both sensors"
+Optical-RADD Overlap,17.277 km²,Area where both sensors detected a signal
+Sentinel-2 Only,"1,720.645 km²",Optical candidates not detected by RADD
+RADD Only,108.495 km²,ADD alerts not detected by Sentinel-2
